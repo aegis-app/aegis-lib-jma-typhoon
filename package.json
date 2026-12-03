@@ -2,6 +2,7 @@
   "dependencies": {
     "aegis-lib-core": "github:aegis-app/aegis-lib-core#v0.1.1"
   },
+  "license": "MIT",
   "description": "台風情報 (気象庁 bosai targetTc.json + 台風ごとの詳細 JSON) の取り込みライブラリ (Aegis ハブ種別ライブラリ)",
   "devDependencies": {
     "@types/node": "^22.0.0",

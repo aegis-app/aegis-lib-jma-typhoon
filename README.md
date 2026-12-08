@@ -24,7 +24,7 @@ Aegis ハブ (aegis-alert-system) の `src/sources/jma.ts` /
 
 Python 版: 兄弟リポジトリ `aegis-lib-jma-typhoon-py` (同じ
 フィクスチャを契約として、出力の一致を契約テストで固定して
-いる。二言語方針は `../SPLIT-PLAN.md` 参照)
+いる。二言語方針は `https://github.com/aegis-app/aegis-lib-core/blob/main/SPLIT-PLAN.md` 参照)
 
 ## 使い方
 
